@@ -10,7 +10,7 @@ import StoreLayout from '../components/store/store-layout';
 import AdminDashboard from '../pages/admin/admin-dashboard';
 
 function PageRoutes() {
-    const { auth } = useAuth();
+    const { auth } = useAuth(); 
     const isAuthenticated = Boolean(auth.token);
 
     return (
